@@ -1,0 +1,2 @@
+[00:00:00 - 00:00:04] Doctor: Hello, what's your problem? I am suffering from diabetes
+[00:00:03 - 00:00:03] Patient: So.

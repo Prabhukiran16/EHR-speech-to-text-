@@ -1,0 +1,14 @@
+[
+  {
+    "start": "00:00:00",
+    "end": "00:00:04",
+    "speaker": "Doctor",
+    "text": "Hello, what's your problem? I am suffering from diabetes"
+  },
+  {
+    "start": "00:00:03",
+    "end": "00:00:03",
+    "speaker": "Patient",
+    "text": "So."
+  }
+]
